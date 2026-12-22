@@ -41,3 +41,6 @@ footer{border-top:1px solid var(--line);font-size:14px;color:#a0a1ac}footer .wra
 
 @media(max-width:575px){.toc{display:grid;grid-template-columns:1fr 1fr}.toc a{justify-content:flex-start}html:lang(zh) .hero:not(.doc) h1{margin-bottom:33px}.illustration{right:-7.5%}}
 @media(max-width:359px){.toc a{font-size:12px;padding-inline:7px}.hero:not(.doc) .intro h1{font-size:30px}html:lang(zh) .hero:not(.doc) .intro h1{font-size:25px}}
+@media(max-width:940px) and (min-width:721px){header .wrap{gap:15px}header nav{gap:17px}.language{padding-left:14px}header nav a{font-size:14px}}
+@media(max-width:480px){nav{gap:0;justify-content:space-between}footer .wrap{justify-content:space-between;gap:12px 6px}}
+@media(max-width:360px){nav a,footer a{font-size:13px}}

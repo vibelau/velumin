@@ -1,0 +1,18 @@
+# Velumin
+
+> Velumin is a photo and video compression app for iPhone and iPad from LOLITA LTD. It is not yet available on the App Store. It processes media on the device and requires iOS 17 or iPadOS 17 or later.
+
+## Product
+
+- [Velumin overview](https://vibelau.github.io/velumin/app/): Screenshots, local JPEG demo, supported languages and launch regions.
+- [Plans](https://vibelau.github.io/velumin/app/#plans): Planned US pricing, introductory trial eligibility and renewal terms.
+- [Support](https://vibelau.github.io/velumin/): Video previews, exports, iCloud, storage, purchases and contact details.
+- [Privacy policy](https://vibelau.github.io/velumin/privacy.html): How the app and support site handle data.
+- [Terms of use](https://vibelau.github.io/velumin/terms.html): License, purchases and subscriptions.
+
+## 简体中文
+
+- [Velumin 产品介绍](https://vibelau.github.io/velumin/zh/app/)
+- [使用帮助](https://vibelau.github.io/velumin/zh/)
+- [隐私政策](https://vibelau.github.io/velumin/zh/privacy.html)
+- [使用条款](https://vibelau.github.io/velumin/zh/terms.html)
