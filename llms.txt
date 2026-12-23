@@ -19,6 +19,8 @@
 
 ## Help and policies
 
+- [iCloud+ comparison](https://vibelau.github.io/velumin/app/#savings) — US standalone storage prices, conditions for a lower bill and the difference after annual Pro fees. Local compression alone does not lower an iCloud bill.
+- [Photo quality](https://vibelau.github.io/velumin/app/#original-quality) — WebP Exact for supported stills, PNG export and why lossy files require a retained original to recover detail.
 - [Plans](https://vibelau.github.io/velumin/app/#plans) — Planned US prices, trial eligibility and renewal terms.
 - [Support](https://vibelau.github.io/velumin/) — Video previews, exports, iCloud, storage, purchases and contact details.
 - [Privacy policy](https://vibelau.github.io/velumin/privacy.html) — How the app and support site handle data.

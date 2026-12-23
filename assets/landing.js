@@ -1,6 +1,29 @@
 'use strict';
 // The gallery uses the app’s own demo screenshots. No auto-advance.
 const find = selector => document.querySelector(selector);
+const revealAnswer = () => {
+  const target = document.getElementById(location.hash.slice(1));
+  if (target?.matches('#faq details')) target.open = true;
+};
+window.addEventListener('hashchange', revealAnswer);
+find('.highlights a[href="#original-quality"]')?.addEventListener('click', () => {
+  find('#original-quality').open = true;
+});
+revealAnswer();
+// All examples are readable as static HTML when scripting is disabled.
+const tierSwitch = find('#tier-switch');
+if (tierSwitch) {
+  const examples = document.querySelectorAll('.plan-case');
+  const chooseTier = () => {
+    const selected = tierSwitch.querySelector('input:checked');
+    if (!selected) return;
+    for (const item of examples) item.hidden = item.dataset.tier !== selected.value;
+  };
+  tierSwitch.addEventListener('change', chooseTier);
+  window.addEventListener('pageshow', chooseTier);
+  chooseTier();
+  tierSwitch.hidden = false;
+}
 const menu = find('.languages');
 if (menu) {
   const dismiss = e => {
