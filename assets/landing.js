@@ -1,6 +1,21 @@
 'use strict';
 // The gallery uses the app’s own demo screenshots. No auto-advance.
 const find = selector => document.querySelector(selector);
+const menu = find('.languages');
+if (menu) {
+  const dismiss = e => {
+    if (menu.open && !menu.contains(e.target)) menu.open = false;
+  };
+  document.addEventListener('click', dismiss);
+  document.addEventListener('focusin', dismiss);
+  menu.addEventListener('keydown', e => {
+    if (menu.open && e.key === 'Escape') {
+      menu.open = false;
+      menu.querySelector('summary').focus();
+    }
+  });
+  window.addEventListener('pageshow', () => { menu.open = false; });
+}
 const slides = Array.from(document.querySelectorAll('.screen img'));
 let current = 0;
 for (const [id, delta] of [['previous', -1], ['next', 1]]) {
@@ -18,14 +33,18 @@ const after = find('#compressed');
 const slider = find('#comparison input');
 const original = Number(source.dataset.bytes);
 const buttons = Array.from(document.querySelectorAll('[data-quality]'));
-const zh = document.documentElement.lang === 'zh-Hans';
-const kb = n => (n / 1000).toFixed(1) + ' kB';
+const locale = document.documentElement.lang;
+const sizeLabel = new Intl.NumberFormat(locale, {
+  style: 'unit', unit: 'kilobyte', minimumFractionDigits: 1, maximumFractionDigits: 1
+});
+const percent = new Intl.NumberFormat(locale, {style: 'percent'});
+const kb = n => sizeLabel.format(n / 1000);
 const canvas = document.createElement('canvas');
 let ticket = 0;
 let pictureURL;
 function updateSplit() {
   find('.picture').style.setProperty('--pos', slider.value + '%');
-  slider.setAttribute('aria-valuetext', (zh ? '原图 ' : 'Original ') + slider.value + '%');
+  slider.setAttribute('aria-valuetext', find('.tag.left').textContent + ' ' + percent.format(Number(slider.value) / 100));
 }
 slider.addEventListener('input', updateSplit);
 updateSplit();
@@ -45,7 +64,7 @@ function encode(button) {
       pictureURL = newURL;
       const diff = (blob.size - original) * 100 / original;
       const change = document.createElement('strong');
-      change.textContent = (diff > 0 ? '+' : '') + Math.round(diff) + '%';
+      change.textContent = (diff > 0 ? '+' : '') + percent.format(diff / 100);
       find('output').replaceChildren(kb(original) + ' → ' + kb(blob.size), change);
       buttons.forEach(b => b.setAttribute('aria-pressed', String(b === button)));
       find('#comparison').hidden = false;

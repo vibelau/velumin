@@ -2,17 +2,27 @@
 
 > Velumin is a photo and video compression app for iPhone and iPad from LOLITA LTD. It is not yet available on the App Store. It processes media on the device and requires iOS 17 or iPadOS 17 or later.
 
-## Product
+## Product pages
 
-- [Velumin overview](https://vibelau.github.io/velumin/app/): Screenshots, local JPEG demo, supported languages and launch regions.
-- [Plans](https://vibelau.github.io/velumin/app/#plans): Planned US pricing, introductory trial eligibility and renewal terms.
-- [Support](https://vibelau.github.io/velumin/): Video previews, exports, iCloud, storage, purchases and contact details.
-- [Privacy policy](https://vibelau.github.io/velumin/privacy.html): How the app and support site handle data.
-- [Terms of use](https://vibelau.github.io/velumin/terms.html): License, purchases and subscriptions.
+- [English · Velumin | Compress Photos & Videos on iPhone and iPad](https://vibelau.github.io/velumin/app/)
+- [Deutsch · Velumin | Fotos und Videos auf iPhone und iPad verkleinern](https://vibelau.github.io/velumin/de/app/)
+- [Español · Velumin | Comprime fotos y vídeos en el iPhone o iPad](https://vibelau.github.io/velumin/es/app/)
+- [Français · Velumin | Compresser photos et vidéos sur iPhone et iPad](https://vibelau.github.io/velumin/fr/app/)
+- [Italiano · Velumin | Comprimi foto e video su iPhone e iPad](https://vibelau.github.io/velumin/it/app/)
+- [Nederlands · Velumin | Foto’s en video’s verkleinen op iPhone en iPad](https://vibelau.github.io/velumin/nl/app/)
+- [Polski · Velumin | Kompresja zdjęć i filmów na iPhonie i iPadzie](https://vibelau.github.io/velumin/pl/app/)
+- [Português (Brasil) · Velumin | Comprima fotos e vídeos no iPhone e iPad](https://vibelau.github.io/velumin/pt-br/app/)
+- [Svenska · Velumin | Komprimera bilder och videor på iPhone och iPad](https://vibelau.github.io/velumin/sv/app/)
+- [日本語 · Velumin｜iPhone・iPadで写真と動画を圧縮](https://vibelau.github.io/velumin/ja/app/)
+- [한국어 · Velumin | iPhone과 iPad에서 사진과 동영상 압축](https://vibelau.github.io/velumin/ko/app/)
+- [简体中文 · Velumin｜iPhone 和 iPad 本地照片与视频压缩工具](https://vibelau.github.io/velumin/zh/app/)
 
-## 简体中文
+## Help and policies
 
-- [Velumin 产品介绍](https://vibelau.github.io/velumin/zh/app/)
+- [Plans](https://vibelau.github.io/velumin/app/#plans) — Planned US prices, trial eligibility and renewal terms.
+- [Support](https://vibelau.github.io/velumin/) — Video previews, exports, iCloud, storage, purchases and contact details.
+- [Privacy policy](https://vibelau.github.io/velumin/privacy.html) — How the app and support site handle data.
+- [Terms of use](https://vibelau.github.io/velumin/terms.html) — License, purchases and subscriptions.
 - [使用帮助](https://vibelau.github.io/velumin/zh/)
 - [隐私政策](https://vibelau.github.io/velumin/zh/privacy.html)
 - [使用条款](https://vibelau.github.io/velumin/zh/terms.html)

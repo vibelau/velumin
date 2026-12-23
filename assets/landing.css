@@ -157,3 +157,45 @@ footer p{margin-top:14px;font-size:13px}
 .more{display:none}
 @media(max-width:830px){.more{display:inline-flex;grid-column:1/-1;align-items:center;justify-content:center;gap:7px;color:var(--muted);font-size:14px;min-height:44px}.more svg{width:16px;transform:rotate(90deg)}}
 @media(min-width:701px) and (max-width:1499px){.hero:before{left:clamp(-220px,30vw - 436px,0px)}}
+
+/* Native language menu stays usable with JavaScript off. */
+.languages{border:0;position:relative}
+.languages summary{min-height:44px;gap:8px;padding:0;font:inherit;white-space:nowrap}
+.languages summary:after{display:none}
+.languages summary svg:first-child{width:18px}
+.languages summary svg:last-child{width:14px;transform:rotate(90deg)}
+.languages[open] summary svg:last-child{transform:rotate(-90deg)}
+.languages summary b{display:none;font-weight:600;letter-spacing:.025em}
+.language-list{position:absolute;z-index:3;right:0;top:calc(100% + 7px);width:min(382px,90vw);padding:9px;display:grid;grid-template-columns:1fr 1fr;gap:2px;border:1px solid #394458;border-radius:18px;background:#0e1725;box-shadow:0 18px 50px #0208139e;max-height:70vh;overflow:auto}
+.language-list a{padding:10px 12px;min-height:44px;border-radius:10px;line-height:1.35;font-size:15px}
+.language-list a:hover,.language-list a:focus-visible{background:#ffffff12}
+.language-list a[aria-current]{font-weight:600;background:#f2cf9617;color:var(--gold)}
+.doc-lang{font-size:10px;font-weight:600;color:#cfd5df;letter-spacing:.06em;vertical-align:middle}
+.footlinks a{white-space:nowrap}
+.footlinks{justify-content:flex-end}
+.showcase{width:clamp(238px,min(23vw,31svh),299px)}
+.device{width:100%}
+.showcase figcaption span{min-width:0;flex:1;line-height:1.32}
+.showcase button{flex-shrink:0}
+.status span,td:nth-child(2){white-space:nowrap}
+.highlights h2,.sectionHead h2{hyphens:auto}
+.actions{flex-wrap:wrap;row-gap:10px}
+:lang(ko) body{word-break:keep-all}
+:is(:lang(ja),:lang(ko)) h1{letter-spacing:-.04em;line-height:1.21;font-weight:600}
+:is(:lang(ja),:lang(ko)) em{font:inherit;font-family:"Hiragino Mincho ProN","Yu Mincho","AppleMyungjo","Noto Serif CJK JP",serif}
+:is(:lang(ja),:lang(ko)) h2{letter-spacing:-.035em;line-height:1.28}
+:is(:lang(ja),:lang(ko)) .kicker{letter-spacing:.07em;font-size:14px}
+html:where(:lang(fr),:lang(nl),:lang(es),:lang(it),:lang(pt),:lang(pl)) h1{font-size:clamp(40px,5.45vw,74px)}
+html:where(:lang(ja),:lang(ko)) h1{font-size:clamp(40px,5.75vw,78px)}
+@media(min-width:831px){nav{position:static;transform:none}header{gap:16px}nav a{white-space:nowrap}}
+@media(max-width:1060px){.languages summary span{display:none}.languages summary b{display:block}.help{padding-inline:12px;gap:5px}.tools{gap:15px}}
+@media(max-width:830px){.languages{position:static}.language-list{top:calc(100% - 5px)}.actions{gap:10px 15px}.primary{padding-inline:16px;gap:8px}.status{gap:10px}.status span{padding-left:10px}}
+@media(max-width:700px){
+ .language-list{width:min(382px,100%)}.help{padding:0}.tools{gap:15px}
+ .showcase{width:clamp(218px,57vw,250px)}
+ html:where(:lang(fr),:lang(nl),:lang(es),:lang(it),:lang(pt),:lang(pl)) h1{font-size:clamp(33px,9.6vw,56px)}
+ html:where(:lang(ja),:lang(ko)) h1{font-size:clamp(37px,11vw,60px)}
+ .footlinks{justify-content:flex-start}.quality button{flex:auto}
+}
+@media(max-width:440px){.languages summary{gap:5px}.help svg{display:none}.tools{gap:12px}.status{font-size:12px}}
+@media(max-width:365px){.language-list a{font-size:14px;padding:8px}.tools{gap:9px}.help{display:none}.actions{gap:6px 13px;font-size:13px}.primary{padding-inline:12px}.primary svg{width:16px}.quality button{font-size:13px}.status{flex-wrap:wrap}}
