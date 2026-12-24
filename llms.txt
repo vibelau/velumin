@@ -19,6 +19,7 @@
 
 ## Help and policies
 
+- [Compress an iPhone video for iMessage or email](https://vibelau.github.io/velumin/guides/compress-iphone-video-for-imessage-email/)
 - [iCloud+ comparison](https://vibelau.github.io/velumin/app/#savings) — US standalone storage prices, conditions for a lower bill and the difference after annual Pro fees. Local compression alone does not lower an iCloud bill.
 - [Photo quality](https://vibelau.github.io/velumin/app/#original-quality) — WebP Exact for supported stills, PNG export and why lossy files require a retained original to recover detail.
 - [Plans](https://vibelau.github.io/velumin/app/#plans) — Planned US prices, trial eligibility and renewal terms.
