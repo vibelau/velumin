@@ -1,5 +1,5 @@
 'use strict';
-// The gallery uses the app’s own demo screenshots. No auto-advance.
+// The gallery shows actual Velumin screens with licensed sample media. No auto-advance.
 const find = selector => document.querySelector(selector);
 const revealAnswer = () => {
   const target = document.getElementById(location.hash.slice(1));

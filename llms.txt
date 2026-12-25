@@ -1,6 +1,12 @@
 # Velumin
 
-> Velumin is a photo and video compression app for iPhone and iPad from LOLITA LTD. It is not yet available on the App Store. It processes media on the device and requires iOS 17 or iPadOS 17 or later.
+> Velumin is a photo and video compression app for iPhone and iPad from LOLITA LTD. [Download Velumin on the App Store](https://apps.apple.com/app/id6850604290) in 34 countries and regions. The app is free to download and offers optional Pro purchases. It processes media on the device and requires iOS 17 or iPadOS 17 or later.
+
+## Quick answers
+
+- Preview up to five seconds before compressing a video. The result is an estimate and video compression is lossy.
+- WebP Exact preserves decoded 8-bit sRGB pixels on supported stills. To undo a lossy export, keep the original or a backup.
+- iCloud+ costs $84 less over 12 months at US 200 GB pricing than at US 2 TB pricing. After a $19.99 annual Pro purchase the difference is $64.01 before tax. This requires fitting all iCloud data in 200 GB and actually staying on or switching to that plan. Velumin cannot change subscriptions. [Apple prices](https://support.apple.com/en-us/108047)
 
 ## Product pages
 
@@ -22,7 +28,7 @@
 - [Compress an iPhone video for iMessage or email](https://vibelau.github.io/velumin/guides/compress-iphone-video-for-imessage-email/)
 - [iCloud+ comparison](https://vibelau.github.io/velumin/app/#savings) — US standalone storage prices, conditions for a lower bill and the difference after annual Pro fees. Local compression alone does not lower an iCloud bill.
 - [Photo quality](https://vibelau.github.io/velumin/app/#original-quality) — WebP Exact for supported stills, PNG export and why lossy files require a retained original to recover detail.
-- [Plans](https://vibelau.github.io/velumin/app/#plans) — Planned US prices, trial eligibility and renewal terms.
+- [Plans](https://vibelau.github.io/velumin/app/#plans) — US prices, trial eligibility and renewal terms.
 - [Support](https://vibelau.github.io/velumin/) — Video previews, exports, iCloud, storage, purchases and contact details.
 - [Privacy policy](https://vibelau.github.io/velumin/privacy.html) — How the app and support site handle data.
 - [Terms of use](https://vibelau.github.io/velumin/terms.html) — License, purchases and subscriptions.
