@@ -2,7 +2,7 @@
 <html lang="zh-Hans"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#050b13"><meta name="color-scheme" content="dark">
-<meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' blob:; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' blob:; style-src 'self'; media-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'; connect-src 'none'">
 <title>Velumin｜iPhone 和 iPad 本地照片与视频压缩工具</title><meta name="description" content="Velumin 在 iPhone 或 iPad 本机压缩照片和视频。先试压 5 秒样片，对比画质和大小，再决定是否替换原片。无需注册，免费版提供累计 1.5 GB 的压缩节省额度。"><meta name="robots" content="max-image-preview:large">
 <link rel="canonical" href="https://vibelau.github.io/velumin/zh/app/"><link rel="alternate" hreflang="en" href="https://vibelau.github.io/velumin/app/">
 <link rel="alternate" hreflang="de" href="https://vibelau.github.io/velumin/de/app/">
@@ -30,12 +30,17 @@
 <header class="wrap"><a class="brand" href="./"><img src="../../assets/icon.png" width="40" height="40" alt="">Velumin</a><nav aria-label="主导航"><a href="#demo">在线演示</a><a href="#plans">价格</a><a href="#faq">常见问题</a></nav>
 <div class="tools"><details class="languages"><summary aria-label="语言 · 简体中文"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Zm0 0c-5 5-5 13 0 18 5-5 5-13 0-18Z"/></svg><span>简体中文</span><b aria-hidden="true">ZH</b><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></summary><div class="language-list"><a href="../../app/" lang="en">English</a><a href="../../de/app/" lang="de">Deutsch</a><a href="../../es/app/" lang="es">Español</a><a href="../../fr/app/" lang="fr">Français</a><a href="../../it/app/" lang="it">Italiano</a><a href="../../nl/app/" lang="nl">Nederlands</a><a href="../../pl/app/" lang="pl">Polski</a><a href="../../pt-br/app/" lang="pt-BR">Português (Brasil)</a><a href="../../sv/app/" lang="sv">Svenska</a><a href="../../ja/app/" lang="ja">日本語</a><a href="../../ko/app/" lang="ko">한국어</a><a href="../../zh/app/" lang="zh-Hans" aria-current="page">简体中文</a></div></details>
 <a class="help" href="../">使用帮助<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div></header>
+<dialog class="film" aria-label="播放短片" aria-describedby="film-description">
+<button type="button" aria-label="关闭">×</button>
+<video controls playsinline preload="none" width="720" height="1280" aria-label="播放短片"></video>
+<p id="film-description">周末的一天，拍了好多遍。先试压 5 秒，看看细节。下一趟旅行，尽管拍。</p>
+</dialog>
 <main id="main">
 <section id="software" class="hero" aria-labelledby="headline"><div class="wrap stage">
 <div class="intro"><h1 id="headline"><span class="kicker">照片与视频压缩</span>留出空间，<br><em>拍下一刻。</em></h1>
 <p class="lead">iCloud+ 快满了？先在 iPhone 或 iPad 上压缩照片和视频。若能继续使用 200 GB 套餐，全年不用升到 2 TB，按美区税前价格可少付 <strong>84 美元</strong>。</p>
 <div class="actions"><a href="https://apps.apple.com/app/id6850604290" class="primary">在 App Store 下载<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a><a href="#savings">算算能省多少</a></div>
-<p class="status">iOS 17+ &nbsp;·&nbsp; iPadOS 17+</p></div>
+<div class="status"><a class="play-film" href="../../assets/films/zh-Hans.mp4" aria-label="播放短片 · 00:14"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4.5h16a1.5 1.5 0 0 1 1.5 1.5v12a1.5 1.5 0 0 1-1.5 1.5H4A1.5 1.5 0 0 1 2.5 18V6A1.5 1.5 0 0 1 4 4.5ZM10 8.8v6.4l5-3.2Z"/></svg> 播放短片 <small>0:14</small></a><span>iOS 17+ · iPadOS 17+</span></div></div>
 <figure class="showcase" aria-label="Velumin 应用截图">
 <div class="device"><div class="screen"><img src="../../assets/gallery/zh-Hans/swipe.jpg" alt="两个人沿海边奔跑。左右滑动照片，可选择保留、压缩或删除。" data-caption="滑动快筛" width="660" height="1434" fetchpriority="high"><img src="../../assets/gallery/zh-Hans/preview.jpg" alt="夕阳下的海滩视频，下方是试压 5 秒的按钮。" data-caption="视频试压" width="660" height="1434" hidden loading="lazy"><img src="../../assets/gallery/zh-Hans/clean.jpg" alt="Velumin 智能清理按大视频、相似照片和截屏分组。" data-caption="智能清理" width="660" height="1434" hidden loading="lazy"></div></div>
 <figcaption><button type="button" id="previous" hidden aria-label="上一张截图"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></button>

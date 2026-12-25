@@ -122,3 +122,25 @@ if ('IntersectionObserver' in window) {
 } else {
   start();
 }
+
+// The linked file also works without JavaScript. Only a viewer gesture starts the stream.
+const film = find('dialog.film');
+const filmLink = find('a.play-film');
+if (film && filmLink && typeof film.showModal === 'function') {
+  const video = film.querySelector('video');
+  filmLink.addEventListener('click', event => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    film.showModal();
+    video.src = filmLink.href;
+    video.play().catch(() => { /* Native controls remain available. */ });
+  });
+  film.querySelector('button').addEventListener('click', () => film.close());
+  film.addEventListener('click', event => { if (event.target === film) film.close(); });
+  film.addEventListener('close', () => {
+    video.pause();
+    video.removeAttribute('src');
+    video.load();
+    filmLink.focus({preventScroll:true});
+  });
+}
