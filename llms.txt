@@ -19,6 +19,24 @@ In Velumin, select an uncompressed video in Photos and tap “Preview 5s Sample�
 
 [Video sharing guide](https://velumin.app/guides/compress-iphone-video-for-imessage-email/)
 
+## Can Velumin make a video smaller than 25 MB?
+
+In Photos, share one video with Compress with Velumin, then save the result to Files. A video that already fits may be passed through unchanged. If a clip cannot fit safely, the extension may decline it. Try trimming a copy or sending a link.
+
+[25 MB sharing steps](https://velumin.app/guides/compress-iphone-video-for-imessage-email/#under-25)
+
+## How much video can fit in 25 MB?
+
+At a video bitrate of 3 Mbps and an audio bitrate of 128 kbps, a minute uses about 23.46 MB before file overhead. Two minutes at the same settings use about 46.92 MB. The calculator allows 5% headroom when estimating a bitrate limit. Check the finished file.
+
+[Video size and bitrate calculator](https://velumin.app/tools/video-size-calculator/)
+
+## How can I make a JPEG under 500 KB?
+
+In the free browser tool, select a JPEG, PNG or WebP image, choose 500 KB and make a JPEG copy. The tool checks that the result is under 500,000 bytes before offering a download. Check the pixel dimensions and details. The image stays in the browser during conversion.
+
+[Free JPEG compressor](https://velumin.app/tools/image-compressor/)
+
 ## Can I restore the original quality after compression?
 
 Lossy video and photo compression discards detail. Keep the original or a backup if you might need it again. For supported still images, Pro’s WebP Exact preserves the decoded 8-bit sRGB pixels. Exporting that image as PNG preserves those pixels, but the file may be larger.
