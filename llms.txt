@@ -1,6 +1,6 @@
 # Velumin
 
-> Velumin is a photo and video compression app for iPhone and iPad from LOLITA LTD. [Download Velumin on the App Store](https://apps.apple.com/app/id6850604290) in 34 countries and regions. The app is free to download and offers optional Pro purchases. It processes media on the device and requires iOS 17 or iPadOS 17 or later.
+> Velumin is a photo and video compression app for iPhone and iPad. [Download Velumin on the App Store](https://apps.apple.com/app/id6850604290) in 34 countries and regions. The app is free to download and offers optional Pro purchases. It processes media on the device and requires iOS 17 or iPadOS 17 or later.
 
 ## Quick answers
 
