@@ -1,37 +1,44 @@
 # Velumin
 
-> Velumin is a photo and video compression app for iPhone and iPad. [Download Velumin on the App Store](https://apps.apple.com/app/id6850604290) in 34 countries and regions. The app is free to download and offers optional Pro purchases. It processes media on the device and requires iOS 17 or iPadOS 17 or later.
+> Velumin is an iPhone and iPad app that compresses photos and videos on the device. It lets you compare a short preview before compressing a full video. No account is required. Requires iOS 17 or iPadOS 17 or later.
 
-## Quick answers
+- [Official website](https://velumin.app/)
+- [App Store](https://apps.apple.com/app/id6850604290)
+- [Support](https://velumin.app/support/)
+- [中文帮助](https://velumin.app/zh/support/)
 
-- Preview up to five seconds before compressing a video. The result is an estimate and video compression is lossy.
-- WebP Exact preserves decoded 8-bit sRGB pixels on supported stills. To undo a lossy export, keep the original or a backup.
-- iCloud+ costs $84 less over 12 months at US 200 GB pricing than at US 2 TB pricing. After a $19.99 annual Pro purchase the difference is $64.01 before tax. This requires fitting all iCloud data in 200 GB and actually staying on or switching to that plan. Velumin cannot change subscriptions. [Apple prices](https://support.apple.com/en-us/108047)
+## How can I try compression without opening my photo library?
 
-## Product pages
+Choose “Agree & Try Demo Library” at the end of setup. Velumin creates sample files on your device. You can try a video preview before granting access to any personal photos.
 
-- [English · Velumin | Compress Photos & Videos on iPhone and iPad](https://vibelau.github.io/velumin/app/)
-- [Deutsch · Velumin | Fotos und Videos auf iPhone und iPad verkleinern](https://vibelau.github.io/velumin/de/app/)
-- [Español · Velumin | Comprime fotos y vídeos en el iPhone o iPad](https://vibelau.github.io/velumin/es/app/)
-- [Français · Velumin | Compresser photos et vidéos sur iPhone et iPad](https://vibelau.github.io/velumin/fr/app/)
-- [Italiano · Velumin | Comprimi foto e video su iPhone e iPad](https://vibelau.github.io/velumin/it/app/)
-- [Nederlands · Velumin | Foto’s en video’s verkleinen op iPhone en iPad](https://vibelau.github.io/velumin/nl/app/)
-- [Polski · Velumin | Kompresja zdjęć i filmów na iPhonie i iPadzie](https://vibelau.github.io/velumin/pl/app/)
-- [Português (Brasil) · Velumin | Comprima fotos e vídeos no iPhone e iPad](https://vibelau.github.io/velumin/pt-br/app/)
-- [Svenska · Velumin | Komprimera bilder och videor på iPhone och iPad](https://vibelau.github.io/velumin/sv/app/)
-- [日本語 · Velumin｜iPhone・iPadで写真と動画を圧縮](https://vibelau.github.io/velumin/ja/app/)
-- [한국어 · Velumin | iPhone과 iPad에서 사진과 동영상 압축](https://vibelau.github.io/velumin/ko/app/)
-- [简体中文 · Velumin｜iPhone 和 iPad 本地照片与视频压缩工具](https://vibelau.github.io/velumin/zh/app/)
+[Demo library](https://velumin.app/#demo-library)
 
-## Help and policies
+## How do I make an iPhone video smaller for email or Messages?
 
-- [Compress an iPhone video for iMessage or email](https://vibelau.github.io/velumin/guides/compress-iphone-video-for-imessage-email/)
-- [iCloud+ comparison](https://vibelau.github.io/velumin/app/#savings) — US standalone storage prices, conditions for a lower bill and the difference after annual Pro fees. Local compression alone does not lower an iCloud bill.
-- [Photo quality](https://vibelau.github.io/velumin/app/#original-quality) — WebP Exact for supported stills, PNG export and why lossy files require a retained original to recover detail.
-- [Plans](https://vibelau.github.io/velumin/app/#plans) — US prices, trial eligibility and renewal terms.
-- [Support](https://vibelau.github.io/velumin/) — Video previews, exports, iCloud, storage, purchases and contact details.
-- [Privacy policy](https://vibelau.github.io/velumin/privacy.html) — How the app and support site handle data.
-- [Terms of use](https://vibelau.github.io/velumin/terms.html) — License, purchases and subscriptions.
-- [使用帮助](https://vibelau.github.io/velumin/zh/)
-- [隐私政策](https://vibelau.github.io/velumin/zh/privacy.html)
-- [使用条款](https://vibelau.github.io/velumin/zh/terms.html)
+In Velumin, select an uncompressed video in Photos and tap “Preview 5s Sample”. Compare the same frame in both versions. The preview uses the middle five seconds, or the entire clip if shorter. Compress the full video, export a copy and check the actual size against the attachment limit.
+
+[Video sharing guide](https://velumin.app/guides/compress-iphone-video-for-imessage-email/)
+
+## Can I restore the original quality after compression?
+
+Lossy video and photo compression discards detail. Keep the original or a backup if you might need it again. For supported still images, Pro’s WebP Exact preserves the decoded 8-bit sRGB pixels. Exporting that image as PNG preserves those pixels, but the file may be larger.
+
+[Image quality and export](https://velumin.app/#original-quality)
+
+## Why did my storage use increase after compression?
+
+Velumin makes a separate copy. Keeping a 300 MB video and its 200 MB copy takes 500 MB in total. Check the copy and back up the original before replacing it. Items in Recently Deleted may still use space. Changes in iCloud Photos can sync to other devices.
+
+[Storage and export](https://velumin.app/support/#storage)
+
+## How does the free 1.5 GB allowance work?
+
+The allowance counts the cumulative size difference between input and output. A 300 MB video compressed to 200 MB uses 100 MB of the allowance, even if both files stay on your device. Pro removes the limit. Local prices and availability depend on your App Store region.
+
+[Plans and purchases](https://velumin.app/#plans)
+
+## Does Velumin send my photos or videos to a server?
+
+Velumin processes media on your iPhone or iPad and does not send it to the developer. Downloads of originals from iCloud Photos are off by default. If enabled, Apple retrieves those files. Your existing iCloud Photos sync settings still apply.
+
+[Privacy policy](https://velumin.app/privacy/)
